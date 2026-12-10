@@ -28,6 +28,10 @@ Explores the "purgatory" of matrix multiplication, from naive $O(N^3)$ loops to 
 A study on concurrent data structures without traditional mutexes.
 - **Key Techniques:** SPSC (Single Producer Single Consumer), CAS (Compare-and-Swap), Memory Barriers, Cache-line alignment.
 
+### 3. [Low-Latency Study](topics/006-low-latency-study)
+Daily hands-on Modern C++17 low-latency optimization notes (W1–W49, Oct 2026–), each with runnable before/after code and measured benchmarks.
+- **Key Techniques:** Cache locality, CPU affinity, lock-free structures, io_uring, kernel bypass, adaptive spin receive, latency measurement.
+
 ## 🚀 Getting Started
 
 ### Prerequisites
